@@ -1,4 +1,4 @@
--   **[🛠 Technologies & Tools]Techs)**
+-   **[🛠 Technologies & Tools](Techs)**
 -   **[📋 Requirements](Requirements)**
 -   **[🚀 Commands](Commands)**
 
