@@ -17,6 +17,8 @@ You can see all the versions in releases with all changes I do on each version.
 <h4 style="margin-top: 0;margin-bottom: 2px">Version follow the NLW classes</h4>
 <h5 style="margin-top: 0;">In Progress</h5>
 
+<br />
+
 -   Create auto dark/light mode, using the operating system color themeM
 
     -   Example how to set dark colors and light colors:
@@ -39,9 +41,11 @@ You can see all the versions in releases with all changes I do on each version.
 
 <br /><br />
 
-<h3 style="margin-bottom: 2px; margin-top: 50px;">Version 1.0</h3>
+<h3 style="margin-bottom: 2px;">Version 1.0</h3>
 <h4 style="margin-top: 0; margin-bottom: 2px">Version follow the NLW classes</h4>
 <h5 style="margin-top: 0">✅ - Released</h5>
+
+<br />
 
 **My custom changes:**
 
