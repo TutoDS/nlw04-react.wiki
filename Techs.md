@@ -6,7 +6,7 @@
 </div>
 
 <h2 style="font-weight: 300">
-	Technologies and Tools
+	🛠 Technologies and Tools
 </h2>
 
 In this project I use some tools and technologies, in topics below you can find that technologies and tools. I leave to you some settings I set on my **IDE** and extensions.

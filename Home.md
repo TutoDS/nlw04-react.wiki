@@ -9,9 +9,9 @@
 
 <h2 style="font-weight: 300; border-bottom: 0">Pages</h2>
 
--   **[Technologies & Tools](/Techs)**
--   **[Requirements](/Requirements)**
--   **[Commands](/Commands)**
+-   **[🛠 Technologies & Tools](/Techs)**
+-   **[📋 Requirements](/Requirements)**
+-   **[🚀Commands](/Commands)**
 
 <div align="right" style="margin-top: 50px">
 	<h6 style="text-transform: uppercase; color: #434343">Have interest in:</h6>

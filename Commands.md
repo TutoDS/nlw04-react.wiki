@@ -6,7 +6,7 @@
 </div>
 
 <h2 style="font-weight: 300">
-	Commands
+	🚀 Commands
 </h2>
 
 To this project you only need one command to run project in local server, but I explain all steps you need follow after clone this repository to your machine.

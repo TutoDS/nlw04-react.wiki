@@ -6,7 +6,7 @@
 </div>
 
 <h2 style="font-weight: 300">
-	Requirements
+	📋 Requirements
 </h2>
 
 For this project you need have installed in your machine this things:
