@@ -13,7 +13,6 @@ To this project you only need one command to run project in local server, but I 
 
 If you have doubts about how to clone this repository, I leave bellow some alternatives to clone my repository.
 
-
 > **Note:** for clone this repository you need have installed in your machine **Git**, **NodeJS**, **NPM** or **Yarn** and use some terminal (**Powershell** in **Windows** or **Terminal** in **macOS** and **Linux.**)
 
 To clone this repository you need run in your terminal one of the commands below:
@@ -24,4 +23,9 @@ To clone this repository you need run in your terminal one of the commands below
 
 > **Note:** the last command only work if you have installed in your machine **GitHub Cli**, if you have interest see this [link](https://cli.github.com).
 
-After clone, you need open **terminal** and navigate to the folder
+After clone, you need open **terminal** and navigate to the folder, for that in your terminal `cd <path>/nlw04-react` and now you can install all packages used in package, for that:
+
+-   **With Yarn:** `yarn`
+-   **With NPM:** `npm install`
+
+After this you can run this project and access in local server, for that only need run `yarn dev` command and access in your browser with [localhost:3000](http://localhost:3000) link.
