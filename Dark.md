@@ -21,7 +21,7 @@ I have some files I use in all application:
 
 -   **`src/styles/global.sass`:** imported in `_app.tsx` to apply style in all application;
 -   **`src/styles/theme.sass`:** importer in server components and in `global.sass` file and in this file I import partials with colors and mixins;
--   **`src/styles/partials/color-mode.scss`:** this file is imported in `global.sass` and where is
+-   **`src/styles/partials/color-mode.scss`:** this file is imported in `global.sass` and here's where the magic happens.
 
 I have other **sass** files, but is partials, like `styles/partials/_colors.sass` and `styles/partials/_mixins.sass`.
 
@@ -56,7 +56,7 @@ $appTitleColor: var(--app-title-color);
 
 The first variables in `:root` is for light theme, and in **media query** I set all colors for the dark theme, and after that I can get that variables and transform in **SASS/SCSS** variables (starts with `$`).
 
-To use normal **CSS** variables in **SASS** variables you only need use `var(--var-name)`, for exemple:
+To use normal **CSS** variables in **SASS** variables you only need use `var(--var-name)`, for example:
 
 ```scss
 :root {
@@ -73,19 +73,14 @@ $appBgColor: var(--bg-color);
 	Result
 </h4>
 
-<div style="display: flex">
-<div style="width: 50%; padding: 10px;">
 
 <h5>Dark Mode</h5>
 
 <a href="https://moveit-tutods.vercel.app">
 <img src="./images/dark.png" alt="Dark Mode" />
 </a>
-</div>
-<div style="width: 50%; padding: 10px;">
+
 <h5>Light Mode</h5>
 <a href="https://moveit-tutods.vercel.app">
 <img src="./images/light.png" alt="Light Mode" />
 </a>
-</div>
-</div>
