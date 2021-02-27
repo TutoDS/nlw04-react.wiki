@@ -81,6 +81,8 @@ But what is the **SASS**?
 - **`.sass`:** don't need `;` and `{}`, only need a correct indentation;
 - **`.scss`:** need `;` and `{}`;
 
+I prefer the variant without needs `;` and `{}`.
+
 But the **SASS** have unique functionalities, like:
 - Is possible use nested syntax, for example:
 	```scss
