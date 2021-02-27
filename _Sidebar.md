@@ -1,3 +1,4 @@
+-   **[🏠 Home](Home)**
 -   **[🛠 Technologies & Tools](Techs)**
 -   **[📋 Requirements](Requirements)**
 -   **[🚀 Commands](Commands)**
