@@ -1,6 +1,8 @@
+-   **[🏠 Home](Home)**
 -   **[🛠 Technologies & Tools](Techs)**
 -   **[📋 Requirements](Requirements)**
 -   **[🚀 Commands](Commands)**
+-   **[🎚 Dark & Light Mode](Dark)**
 
 <div align="right" style="margin-top: 50px">
 	<h6 style="text-transform: uppercase; color: #434343">Have interest in:</h6>
