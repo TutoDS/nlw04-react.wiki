@@ -3,6 +3,7 @@
 -   **[📋 Requirements](Requirements)**
 -   **[🚀 Commands](Commands)**
 -   **[🎚 Dark & Light Mode](Dark)**
+-   **[📑 Versions](Versions)**
 
 <div align="right" style="margin-top: 50px">
 	<h6 style="text-transform: uppercase;">Have interest in:</h6>
