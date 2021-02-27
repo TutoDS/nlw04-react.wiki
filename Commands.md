@@ -29,3 +29,9 @@ After clone, you need open **terminal** and navigate to the folder, for that in 
 -   **With NPM:** `npm install`
 
 After this you can run this project and access in local server, for that only need run `yarn dev` command and access in your browser with [localhost:3000](http://localhost:3000) link.
+
+<div align="center" style="margin-top: 20px">
+<a href="#">
+<img src="./images/yarn-dev.png" alt="yarn dev" width="800px">
+</a>
+</div>
