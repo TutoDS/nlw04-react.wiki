@@ -1,6 +1,6 @@
--   **[🛠 Technologies & Tools](https://github.com/TutoDS/nlw04-react/wiki//Techs)**
--   **[📋 Requirements](https://github.com/TutoDS/nlw04-react/wiki//Requirements)**
--   **[🚀 Commands](https://github.com/TutoDS/nlw04-react/wiki//Commands)**
+-   **[🛠 Technologies & Tools]Techs)**
+-   **[📋 Requirements](Requirements)**
+-   **[🚀 Commands](Commands)**
 
 <div align="right" style="margin-top: 50px">
 	<h6 style="text-transform: uppercase; color: #434343">Have interest in:</h6>
