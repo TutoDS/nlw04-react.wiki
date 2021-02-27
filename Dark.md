@@ -56,6 +56,16 @@ $appTitleColor: var(--app-title-color);
 
 The first variables in `:root` is for light theme, and in **media query** I set all colors for the dark theme, and after that I can get that variables and transform in **SASS/SCSS** variables (starts with `$`).
 
+To use normal **CSS** variables in **SASS** variables you only need use `var(--var-name)`, for exemple:
+
+```scss
+:root {
+	--bg-color: #fff;
+}
+
+$appBgColor: var(--bg-color);
+```
+
 > **Note:** I use `.scss` extension in this file to set variables in `:root`.
 > **Remember:** this file is imported in `global.sass`, but if you prefer you can paste that code in `global.sass` file.
 
