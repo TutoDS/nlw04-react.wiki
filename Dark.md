@@ -70,6 +70,44 @@ $appBgColor: var(--bg-color);
 > **Remember:** this file is imported in `global.sass`, but if you prefer you can paste that code in `global.sass` file.
 
 <h4 style="font-weight: 300">
+	How to use <strong>SASS</strong>?
+</h4>
+
+For use **SASS** in your **NextJS** project you need add to dependencies, for that run `yarn add sass` or `npm install sass`. After run this command is possible use `.sass` files.
+
+But what is the **SASS**?
+
+**SASS** is a **CSS** preprocessor, in short, **CSS** preprocessor is a program that lets you generate in short from the own unique syntax. You have two variants of **SASS**:
+- **`.sass`:** don't need `;` and `{}`, only need a correct indentation;
+- **`.scss`:** need `;` and `{}`;
+
+But the **SASS** have unique functionalities, like:
+- Is possible use nested syntax, for example:
+	```scss
+	.my-class
+		font-weight: 300
+		color: black
+
+		a		// <a> element inside element with class="my-class"
+			text-decoration: none
+	```
+
+<div style="margin-top: 5px" />
+
+- You can build functions and mixins to reuse code, for example:
+	```scss
+	=flex-settings($direct: row)
+		display: flex
+		flex-direction: $direct
+
+
+	.my-class
+		+flex-settings()
+	```
+	> In example above, I reuse the code inside `flex-settings` mixin, that's mixin can receive one parameter to change the flex direction, but by default I set the direction value is row
+
+
+<h4 style="font-weight: 300">
 	Result
 </h4>
 
