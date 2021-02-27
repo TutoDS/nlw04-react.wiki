@@ -24,7 +24,7 @@ In this project I use some tools and technologies, in topics below you can find 
 </a>
 
 <a href="#">
-	<img alt="NestJS" src="https://img.shields.io/badge/nestjs%20-%23E0234E.svg?&style=for-the-badge&logo=nestjs&logoColor=white" />
+	<img alt="Next JS" src="https://img.shields.io/badge/next%20js%20-%23000000.svg?&style=for-the-badge&logo=next.js&logoColor=white"/>
 </a>
 
 <a href="#">
