@@ -11,7 +11,9 @@
 
 You can see all the versions in releases with all changes I do on each version.
 
-<h3 style="margin-bottom: 2px; margin-top: 20px;">Version 2.0</h3>
+<br />
+
+<h3 style="margin-bottom: 2px; ">Version 2.0</h3>
 <h4 style="margin-top: 0;margin-bottom: 2px">Version follow the NLW classes</h4>
 <h5 style="margin-top: 0;">In Progress</h5>
 
@@ -34,6 +36,8 @@ You can see all the versions in releases with all changes I do on each version.
 <div style="margin-top: 5px" ></div>
 
 -   Add package (`react-use`) to close **Level Up Modal** when press `ESC` key;
+
+<br /><br />
 
 <h3 style="margin-bottom: 2px; margin-top: 50px;">Version 1.0</h3>
 <h4 style="margin-top: 0; margin-bottom: 2px">Version follow the NLW classes</h4>
